@@ -14,3 +14,8 @@ but you are better off using the most up to date [enterprise extensions](https:/
 ## contributing
 If you update any jupyter notebooks, **PLEASE** run a **Restart & Clear Output** under the **Kernel** menu.
 This helps keep change-logs cleaner.
+
+## attribution
+If you make use of these odes please cite the following works:
+- IPTA DR2 Lite Analysis: https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3028L/abstract
+- IPTA DR2 Isotropic Gravitational Wave Background Search: https://ui.adsabs.harvard.edu/abs/2022MNRAS.510.4873A/abstract
